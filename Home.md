@@ -1,1 +1,3 @@
-This will be the full documentation
+TODO
+- Explain pip installation
+- Explain the documentation structure
