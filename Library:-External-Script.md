@@ -45,7 +45,7 @@ The commands that can be called on a transaction object are exactly the same as 
 ## Queue tags
 TODO: add description of queue tags
 
-<br>
+\
 To set a new queue tag:
 ```Python
 await conn.set_queue_tag(tag_id, wait_for_completion)
@@ -55,7 +55,7 @@ The queue tag identifier
 - `wait_for_completion: bool` | _optional kwarg, default = False_
 Wait with returning until the queue tag completes
 
-<br>
+\
 To wait for a previously set queue tag:
 ```Python
 await conn.wait_for_queue_tag(tag_id, timeout)
@@ -84,7 +84,7 @@ await conn.set_base(base)
 - `base: string` | _mandatory arg_
 Identifier of a base in TMFlow
   
-
+\
 To set the motion frame of reference (base) to a custom configuration:
 ```Python
 await conn.set_base(base)
@@ -92,7 +92,7 @@ await conn.set_base(base)
 - `base: [X (mm), Y (mm), Z (mm), RX (deg), RY (deg), RZ (deg)]` | _mandatory arg_
 Frame of reference which will be set as the base
   
-
+\
 To set the tool center point (TCP):
 ```Python
 await conn.set_tcp(tcp, weight, inertia)
@@ -104,7 +104,7 @@ The weight of the tool
 - `inertia ([IX, IY, IZ, X (mm), Y (mm), Z (mm), RX (deg), RY (deg), RZ (deg)])`: _optional kwarg, default = None_
 Tool's moment of inertia and its frame of reference  
   
-  
+\
 To set the load weight:
 ```Python
 await conn.set_load_weight(weight)
@@ -116,6 +116,7 @@ The weight of the tool in kilograms
 ### PVT
 TODO: add description of PVT (?)
 
+\
 To execute a PVT path of points:
 ```Python
 trsct = conn.start_transaction()
@@ -133,9 +134,9 @@ Motion goal expressed in point and rotation
 - `weight: float (kg)`, _optional kwarg, default = None_
 If specified, the weight of the tool
 - `inertia ([IX, IY, IZ, X (mm), Y (mm), Z (mm), RX (deg), RY (deg), RZ (deg)])`: _optional kwarg, default = None_
-If set, tool's moment of inertia and its frame of reference  
-  
-  
+If set, tool's moment of inertia and its frame of reference
+
+\
 To execute a PVT path of joint angles:
 ```Python
 trsct = conn.start_transaction()
