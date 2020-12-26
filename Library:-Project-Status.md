@@ -24,7 +24,7 @@ The IP address of the robot
 - `conn_timeout (int)`: _optional kwarg, default = 3_
 The duration in seconds before a connection attempt times out
 
-Given the connection object `conn`, various actions can be executed. These will now be discussed.
+Given the connection object `conn`, various actions can be performed. These will now be discussed.
 
 ## Querying if project is in `Listen` node
 ```Python
