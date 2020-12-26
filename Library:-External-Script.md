@@ -83,16 +83,16 @@ await conn.set_base(base)
 ```
 - `base: string` | _mandatory arg_
 Identifier of a base in TMFlow
+  
 
-<br>
 To set the motion frame of reference (base) to a custom configuration:
 ```Python
 await conn.set_base(base)
 ```
 - `base: [X (mm), Y (mm), Z (mm), RX (deg), RY (deg), RZ (deg)]` | _mandatory arg_
 Frame of reference which will be set as the base
+  
 
-<br>
 To set the tool center point (TCP):
 ```Python
 await conn.set_tcp(tcp, weight, inertia)
@@ -102,9 +102,9 @@ Motion goal expressed in point and rotation
 - `weight: float (kg)`, _optional kwarg, default = None_
 The weight of the tool
 - `inertia ([IX, IY, IZ, X (mm), Y (mm), Z (mm), RX (deg), RY (deg), RZ (deg)])`: _optional kwarg, default = None_
-Tool's moment of inertia and its frame of reference
-
-<br>
+Tool's moment of inertia and its frame of reference  
+  
+  
 To set the load weight:
 ```Python
 await conn.set_load_weight(weight)
@@ -133,9 +133,9 @@ Motion goal expressed in point and rotation
 - `weight: float (kg)`, _optional kwarg, default = None_
 If specified, the weight of the tool
 - `inertia ([IX, IY, IZ, X (mm), Y (mm), Z (mm), RX (deg), RY (deg), RZ (deg)])`: _optional kwarg, default = None_
-If set, tool's moment of inertia and its frame of reference
-
-<br>
+If set, tool's moment of inertia and its frame of reference  
+  
+  
 To execute a PVT path of joint angles:
 ```Python
 trsct = conn.start_transaction()
