@@ -18,7 +18,7 @@ async def main():
 try: asyncio.run(main())
 except KeyboardInterrupt: pass # user interrupted with Ctrl+C
 ```
-Arguments for `techmanpy.connect_sct()` |
+Arguments for `techmanpy.connect_sct()`:
 - `robot_ip: str` | _mandatory kwarg_  
 The IP address of the robot
 - `conn_timeout: int (s)` | _optional kwarg, default = 3_  
@@ -112,7 +112,7 @@ await conn.set_load_weight(weight)
 The weight of the tool in kilograms
 
 ## PVT motion
-TODO: add description of PVT (?)
+TODO: add description of PVT motion
 
 \
 To execute a PVT path of points:
@@ -154,7 +154,7 @@ Motion velocity goal expressed in joint angles
 Intended duration of the motion
 
 ## PTP motion
-TODO: Explanation of PTP
+TODO: Explanation of PTP motion
 
 \
 To move to an absolute point:
@@ -188,7 +188,7 @@ The duration for accelerating to the maximum speed
 - `blending_perc: float (%)` | _optional kwarg, default = 0.0_  
 The blending percentage for the motion
 - `relative_to_tcp: bool` | _optional kwarg, default = False_  
-Move relative to the TCP. If not enabled, the active base will be used.
+Move relative to the TCP. If not enabled, the active base will be used
 - `use_precise_positioning: bool` | _optional kwarg, default = False_  
 Use precise positioning. This will result in a more accurate pose, but can cause more stress to the joints
 
@@ -225,7 +225,7 @@ The blending percentage for the motion
 Use precise positioning. This will result in a more accurate pose, but can cause more stress to the joints
 
 ## Path motion
-TOOD: Explanation of path (?)
+TOOD: Explanation of path motion
 
 \
 To move to an absolute point:
@@ -255,7 +255,7 @@ The duration for accelerating to the maximum speed
 - `blending_perc: float (%)` | _optional kwarg, default = 0.0_  
 The blending percentage for the motion
 - `relative_to_tcp: bool` | _optional kwarg, default = False_  
-Move relative to the TCP. If not enabled, the active base will be used.
+Move relative to the TCP. If not enabled, the active base will be used
 
 \
 To move to absolute joint angles:
@@ -286,7 +286,7 @@ The duration for accelerating to the maximum speed
 The blending percentage for the motion
 
 ## Line motion
-TOOD: Explanation of line
+TOOD: Explanation of line motion
 
 \
 To move to an absolute point:
@@ -331,7 +331,7 @@ Describe the blending as a radius. This changes the `blending` argument to `int 
 Use precise positioning. This will result in a more accurate pose, but can cause more stress to the joints
 
 ## Circle motion
-TOOD: Explanation of circle (?)
+TOOD: Explanation of circle motion
 
 \
 To move on a circular path:
@@ -347,7 +347,7 @@ The speed at which the motion should maximally occur
 - `acceleration_duration: int (ms)` | _mandatory arg_  
 The duration for accelerating to the maximum speed
 - `arc_angle: int (deg)` | _optional kwarg, default = 0_  
-The arc angle on which the TCP will keep the same pose and move from current point to the assigned arc angle via the given point and end point. If this value is 0, the TCP will move from current point and pose to end point and pose via the point on arc with linear interpolation on pose.
+The arc angle on which the TCP will keep the same pose and move from current point to the assigned arc angle via the given point and end point. If this value is 0, the TCP will move from current point and pose to end point and pose via the point on arc with linear interpolation on pose
 - `blending_perc: float (%)` | _optional kwarg, default = 0.0_  
 The blending for the motion
 - `speed_is_velocity: bool` | _optional kwarg, default = False_  
