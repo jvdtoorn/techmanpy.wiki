@@ -91,12 +91,24 @@ await conn.set_base(base)
 Frame of reference which will be set as the base
   
 \
-To set the tool center point (TCP):
+To set the tool center point (TCP) to an existing configuration:
+```Python
+await conn.set_tcp(tcp, weight, inertia)
+```
+- `tcp: string` | _mandatory arg_  
+Identifier of a tool center point in TMFlow
+- `weight: float (kg)` | _optional kwarg, default = None_  
+The weight of the tool
+- `inertia: [IX, IY, IZ, X (mm), Y (mm), Z (mm), RX (deg), RY (deg), RZ (deg)]` | _optional kwarg, default = None_  
+Tool's moment of inertia and its frame of reference  
+  
+\
+To set the tool center point (TCP) to a custom configuration:
 ```Python
 await conn.set_tcp(tcp, weight, inertia)
 ```
 - `tcp: [X (mm), Y (mm), Z (mm), RX (deg), RY (deg), RZ (deg)]` | _mandatory arg_  
-Motion goal expressed in point and rotation
+Tool center point expressed in point and rotation
 - `weight: float (kg)` | _optional kwarg, default = None_  
 The weight of the tool
 - `inertia: [IX, IY, IZ, X (mm), Y (mm), Z (mm), RX (deg), RY (deg), RZ (deg)]` | _optional kwarg, default = None_  
