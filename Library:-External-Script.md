@@ -28,7 +28,6 @@ Suppress warnings, which normally get printed to the console
 
 Given the connection object `conn`, various actions can be performed. These will now be discussed.
 
-#### Transaction
 To send multiple commands as a whole, a transaction can be used:
 ```Python
 trsct = conn.start_transaction()
@@ -76,7 +75,7 @@ To resume a paused project:
 await conn.resume_project()
 ```
 
-## Motion Parameters
+## Motion parameters
 To set the motion frame of reference (base) to an existing configuration:
 ```Python
 await conn.set_base(base)
@@ -112,8 +111,7 @@ await conn.set_load_weight(weight)
 - `weight: float (kg)` | _mandatory arg_  
 The weight of the tool in kilograms
 
-## Motion
-### PVT
+## PVT motion
 TODO: add description of PVT (?)
 
 \
@@ -155,7 +153,7 @@ Motion velocity goal expressed in joint angles
 - `duration: float (s)` | _mandatory arg_  
 Intended duration of the motion
 
-# PTP
+## PTP motion
 TODO: Explanation of PTP
 
 \
@@ -226,7 +224,7 @@ The blending percentage for the motion
 - `use_precise_positioning: bool` | _optional kwarg, default = False_  
 Use precise positioning. This will result in a more accurate pose, but can cause more stress to the joints
 
-# Path
+## Path motion
 TOOD: Explanation of path (?)
 
 \
@@ -287,7 +285,7 @@ The duration for accelerating to the maximum speed
 - `blending_perc: float (%)` | _optional kwarg, default = 0.0_  
 The blending percentage for the motion
 
-# Line
+## Line motion
 TOOD: Explanation of line
 
 \
@@ -332,7 +330,7 @@ Describe the blending as a radius. This changes the `blending` argument to `int 
 - `use_precise_positioning: bool` | _optional kwarg, default = False_  
 Use precise positioning. This will result in a more accurate pose, but can cause more stress to the joints
 
-# Circle
+## Circle motion
 TOOD: Explanation of circle (?)
 
 \
