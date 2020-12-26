@@ -19,9 +19,9 @@ try: asyncio.run(main())
 except KeyboardInterrupt: pass # user interrupted with Ctrl+C
 ```
 Arguments for `techmanpy.connect_sta()`:
-- `robot_ip: str` | _mandatory kwarg_
+- `robot_ip: str` | _mandatory kwarg_  
 The IP address of the robot
-- `conn_timeout: int (s)` | _optional kwarg, default = 3_
+- `conn_timeout: int (s)` | _optional kwarg, default = 3_  
 The duration before a connection attempt times out
 
 Given the connection object `conn`, various actions can be performed. These will now be discussed.
@@ -37,7 +37,7 @@ To query the status of queue tag `3`:
 ```Python
 tag_status = await conn.get_queue_tag_status(tag_id)
 ```
-- `tag_id: int` | _mandatory arg_
+- `tag_id: int` | _mandatory arg_  
 The queue tag identifier, any value between 1 and 15
 
 Returns `True` if the queue up until the tag completed, otherwise it will return `False`.
