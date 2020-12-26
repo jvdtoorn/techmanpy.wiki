@@ -20,7 +20,6 @@ async def main():
 try: asyncio.run(main())
 except KeyboardInterrupt: pass # user interrupted with Ctrl+C
 ```
-Arguments for `techmanpy.connect_svr()`:
 - `robot_ip: str` | _mandatory kwarg_  
 The IP address of the robot
 - `client_id: str` | _optional kwargs, default = 'SVRpy'_  

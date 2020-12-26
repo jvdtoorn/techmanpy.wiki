@@ -18,7 +18,6 @@ async def main():
 try: asyncio.run(main())
 except KeyboardInterrupt: pass # user interrupted with Ctrl+C
 ```
-Arguments for `techmanpy.connect_sct()`:
 - `robot_ip: str` | _mandatory kwarg_  
 The IP address of the robot
 - `conn_timeout: int (s)` | _optional kwarg, default = 3_  
