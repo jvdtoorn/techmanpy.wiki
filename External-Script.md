@@ -215,9 +215,6 @@ The blending percentage for the motion
 Use precise positioning. This will result in a more accurate pose, but can cause more stress to the joints
 
 ## Path motion
-TOOD: Explanation of path motion
-
-\
 To move to an absolute point:
 ```Python
 await conn.move_to_point_path(tcp_point_goal, velocity, acceleration_duration, [blending_perc])
@@ -276,9 +273,6 @@ The duration for accelerating to the maximum speed
 The blending percentage for the motion
 
 ## Line motion
-TOOD: Explanation of line motion
-
-\
 To move to an absolute point:
 ```Python
 await conn.move_to_point_line(tcp_point_goal, speed, acceleration_duration, [blending, speed_is_velocity, blending_is_radius, use_precise_positioning])
@@ -321,9 +315,6 @@ Describe the blending as a radius. This changes the `blending` argument to `int 
 Use precise positioning. This will result in a more accurate pose, but can cause more stress to the joints
 
 ## Circle motion
-TOOD: Explanation of circle motion
-
-\
 To move on a circular path:
 ```Python
 await conn.move_on_circle(tcp_point_1, tcp_point_2, speed, acceleration_duration, [arc_angle, blending_perc, speed_is_velocity, use_precise_positioning])
