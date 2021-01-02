@@ -40,5 +40,5 @@ As could be seen in the previous example, all `techmanpy` related errors can be 
 Use `print(e)` on the catched exception for more information.
 
 ## Queue tags
-TMFlow makes use of a queue when multiple commands are received. This means that when a new command is received while motion is ongoing, it will be appended to the command queue. Then once the initial motion is complete the new command will be executed.  
-Queue tags make it possible to attach an identifier for a certain item in the queue, which can be later used as a reference to query the execution status. The commands for setting a queue tag and obtaining its status are mentioned on the [Project Status](https://github.com/jvdtoorn/techmanpy/wiki/Project-Status) and [External Script](https://github.com/jvdtoorn/techmanpy/wiki/External-Script) pages.
+TMFlow makes use of a queue when multiple commands are received. This means that when a new command is received while motion is ongoing, it will be appended to the command queue. Then, only once the initial motion is complete, will the new command be executed.  
+Queue tags make it possible to attach an identifier for a certain item in the queue. This tag can then later be used as a reference to query the execution status. The commands for setting a queue tag and obtaining its status are mentioned on the [Project Status](https://github.com/jvdtoorn/techmanpy/wiki/Project-Status) and [External Script](https://github.com/jvdtoorn/techmanpy/wiki/External-Script) pages.

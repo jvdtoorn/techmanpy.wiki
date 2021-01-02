@@ -2,21 +2,9 @@ The project status interface makes it possible to query project related internal
 
 To setup a connection with the project status interface:
 ```Python
-#!/usr/bin/env python
-
-import asyncio
-import techmanpy
-from techmanpy import TechmanException
-
-async def main():
-   try: 
-      async with techmanpy.connect_sta(robot_ip, [conn_timeout]) as conn:
-         # connection established
-         ...
-   except TechmanException as e: print(e) # connection could not be established
-
-try: asyncio.run(main())
-except KeyboardInterrupt: pass # user interrupted with Ctrl+C
+async with techmanpy.connect_sta(robot_ip, [conn_timeout]) as conn:
+   # connection established
+   ...
 ```
 - `robot_ip: str` | _mandatory kwarg_  
 The IP address of the robot

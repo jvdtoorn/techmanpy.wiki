@@ -4,21 +4,9 @@ To see all available internal parameters, go to `Settings > Connection > Etherne
 
 To setup a connection with the TMFlow server:
 ```Python
-#!/usr/bin/env python
-
-import asyncio
-import techmanpy
-from techmanpy import TechmanException
-
-async def main():
-   try: 
-      async with techmanpy.connect_svr(robot_ip, [client_id, conn_timeout]) as conn:
-         # connection established
-         ...
-   except TechmanException as e: print(e) # connection could not be established
-
-try: asyncio.run(main())
-except KeyboardInterrupt: pass # user interrupted with Ctrl+C
+async with techmanpy.connect_svr(robot_ip, [client_id, conn_timeout]) as conn:
+   # connection established
+   ...
 ```
 - `robot_ip: str` | _mandatory kwarg_  
 The IP address of the robot

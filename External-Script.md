@@ -2,21 +2,9 @@ The external script interface makes it possible to send motion related commands 
 
 To setup a connection with the external script interface:
 ```Python
-#!/usr/bin/env python
-
-import asyncio
-import techmanpy
-from techmanpy import TechmanException
-
-async def main():
-   try: 
-      async with techmanpy.connect_sct(robot_ip, [client_id, conn_timeout, suppress_warns]) as conn:
-         # connection established
-         ...
-   except TechmanException as e: print(e) # connection could not be established
-
-try: asyncio.run(main())
-except KeyboardInterrupt: pass # user interrupted with Ctrl+C
+async with techmanpy.connect_sct(robot_ip, [client_id, conn_timeout, suppress_warns]) as conn:
+   # connection established
+   ...
 ```
 - `robot_ip: str` | _mandatory kwarg_  
 The IP address of the robot
