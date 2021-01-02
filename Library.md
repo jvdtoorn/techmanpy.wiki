@@ -26,7 +26,7 @@ except KeyboardInterrupt: pass # user interrupted with Ctrl+C
 ```
 Three important qualities can immediately be noticed:
 1. `techmanpy` uses `asyncio` for all communication. This means that it must run in an `async` function in which communication calls have to use the `await`' keyword.
-2. A connection object is created using an [asynchronous context manager](https://www.python.org/dev/peps/pep-0492/#asynchronous-context-managers-and-async-with), characterized by the `async with ... as ...:` syntax. This ensures that all connections are gracefully shutdown, and not kept open if unnecessary.
+2. A connection object is created using an [asynchronous context manager](https://www.python.org/dev/peps/pep-0492/#asynchronous-context-managers-and-async-with), characterized by the `async with` keywords. This ensures that all connections are gracefully shutdown, and not kept open if unnecessary.
 
 ## Handling errors
 As could be seen in the previous example, all `techmanpy` related errors can be catched as a `TechmanException`. It encapsulates connection, packet and protocol related errors. Specifically the following subexceptions exist:
