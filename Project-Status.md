@@ -1,4 +1,4 @@
-The project status interface makes it possible to query project related internal parameters. Specifically, it can be queried to check if the project is in a `Listen` node and if a certain queue tag has been completed (queue tags are explained on the [External Script](https://github.com/jvdtoorn/techmanpy/wiki/Library%3A-External-Script) page)
+The project status interface makes it possible to query project related internal parameters. Specifically, it can be queried to check if the project is in a `Listen` node and if a certain queue tag has been completed.
 
 To setup a connection with the project status interface:
 ```Python
