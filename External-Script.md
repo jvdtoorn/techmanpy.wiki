@@ -29,10 +29,7 @@ Calling `submit` on the transaction object will flush the buffer and send all co
 The commands that can be called on a transaction object are exactly the same as the commands that can be called on the connection object directly. The only important difference is that transaction commands are _not_ executed directly (so don't need the `await` keyword), whereas connection commands _are_ directly executed (do need the `await` keyword).
 
 ## Queue tags
-TODO: add description of queue tags
-
-\
-To set a new queue tag:
+To set a queue tag for the last-sent command:
 ```Python
 await conn.set_queue_tag(tag_id, [wait_for_completion])
 ```
@@ -111,9 +108,6 @@ await conn.set_load_weight(weight)
 The weight of the tool in kilograms
 
 ## PVT motion
-TODO: add description of PVT motion
-
-\
 To execute a PVT path of points:
 ```Python
 trsct = conn.start_transaction()
@@ -153,9 +147,6 @@ Motion velocity goal expressed in joint angles
 Intended duration of the motion
 
 ## PTP motion
-TODO: Explanation of PTP motion
-
-\
 To move to an absolute point:
 ```Python
 await conn.move_to_point_ptp(tcp_point_goal, speed_perc, acceleration_duration, [blending_perc, use_precise_positioning, pose_goal])

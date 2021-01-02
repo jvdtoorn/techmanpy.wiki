@@ -3,6 +3,8 @@ This section provides a reference and explanation of all `techmanpy` library fun
 2. Functions to query the [Project Status](https://github.com/jvdtoorn/techmanpy/wiki/Project-Status)
 3. Functions to send motion commands using the [External Script](https://github.com/jvdtoorn/techmanpy/wiki/External-Script) interface
 
+For an elaboration on the mentioned terms and concepts, consult the [TMFlow manual](https://github.com/jvdtoorn/techmanpy/wiki/resources/tmflow-manual.pdf).
+
 This page will explain general characteristics of the library, and explain common concepts.
 
 ## Setting up a `techmanpy` connection

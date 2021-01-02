@@ -20,7 +20,7 @@ in_listen_node = await conn.is_listen_node_active()
 Returns `True` if the project is currently in a `Listen` node, otherwise it will return `False`.
 
 ## Querying queue tag status
-To query the status of queue tag `3`:
+To query the status of a queue tag:
 ```Python
 tag_status = await conn.get_queue_tag_status(tag_id)
 ```
