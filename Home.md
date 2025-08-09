@@ -1,5 +1,5 @@
 Welcome to the full documentation of `techmanpy`! This Wiki has two main objectives:  
-1. Explan how to set up your Techman robot to allow for external communication
+1. Explain how to set up your Techman robot to allow for external communication
 2. Provide a reference and explanation of all library functions
 
 ## Before you get started
